@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { useNavigate, useLocation } from 'react-router-dom';
 import {
   Sparkles, Mail, Lock, User as UserIcon, Eye, EyeOff,
-  ArrowRight, ShieldCheck, CheckCircle2, AlertCircle, X
+  ArrowRight, CheckCircle2, AlertCircle, X
 } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { useToast } from '../context/ToastContext';
