@@ -1,18 +1,80 @@
-# React + Vite
+# Insight Nexus Pro
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+AI-Powered Interior Design & Furniture Commerce Platform.
 
-Currently, two official plugins are available:
+## 📁 Project Architecture
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The codebase is organized into cleanly separated frontend and backend modules:
 
-## React Compiler
+```
+Insight Nexus Pro/
+├── frontend/                  # React + TypeScript + Vite Client Application
+│   ├── public/                # Static icons and assets
+│   ├── src/
+│   │   ├── assets/            # Logos and imagery
+│   │   ├── components/        # Reusable UI, layout, auth & design components
+│   │   ├── context/           # App, Auth, Theme, Design & Toast contexts
+│   │   ├── data/              # Furniture catalog, styles, quiz datasets
+│   │   ├── hooks/             # Custom hooks (e.g. useDesignAI)
+│   │   ├── pages/             # 16 complete application view pages
+│   │   ├── services/          # API & Retailer comparison services
+│   │   ├── App.tsx            # Main router & provider wrapper
+│   │   ├── index.css          # Design system & styles
+│   │   └── main.tsx           # React entry point
+│   ├── package.json           # Frontend dependencies & scripts
+│   ├── tsconfig.json          # TypeScript configuration
+│   └── vite.config.ts         # Vite build configuration
+│
+├── backend/                   # Node.js + Express + TypeScript API Server
+│   ├── src/
+│   │   ├── config/            # Environment & MongoDB database configuration
+│   │   ├── services/          # Gemini AI generation & room analysis
+│   │   ├── utils/             # Winston logger & helpers
+│   │   └── index.ts           # Express server entry point
+│   ├── tests/                 # QA Test Suite & Unit/Integration test cases
+│   │   ├── unit/              # Catalog & retailer service unit tests
+│   │   └── run-all-tests.mjs  # CLI test suite runner
+│   ├── .env.example           # Backend environment configuration template
+│   ├── package.json           # Backend dependencies & scripts
+│   ├── tsconfig.json          # TypeScript server configuration
+│   └── jest.config.js         # Jest unit test configuration
+│
+└── README.md                  # Project overview and instructions
+```
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+---
 
-Note: This will impact Vite dev & build performances.
+## 🚀 Getting Started
 
-## Expanding the ESLint configuration
+### 1. Frontend Setup & Launch
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+cd frontend
+npm install
+npm run dev
+```
+The client will start locally (default: `http://localhost:5173`).
+
+### 2. Backend Setup & Launch
+
+```bash
+cd backend
+npm install
+cp .env.example .env     # (or copy .env.example to .env on Windows)
+npm run dev
+```
+The API server will run at `http://localhost:5000` (runs in Mock Mode automatically if external API keys are not provided).
+
+---
+
+## 🧪 Running QA & Domain Tests
+
+From the project root:
+```bash
+node backend/tests/run-all-tests.mjs
+```
+Or run backend unit tests via Jest:
+```bash
+cd backend
+npm test
+```

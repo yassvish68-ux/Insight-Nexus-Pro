@@ -1,10 +1,10 @@
 import assert from 'node:assert';
-import { furnitureCatalog, decorCatalog } from '../../client/src/data/catalog.js';
+import { furnitureCatalog, decorCatalog } from '../../../frontend/src/data/catalog.ts';
 import {
   getDefaultBestPrices,
   calculatePriceSummary,
   generateRetailerCheckoutUrl,
-} from '../../client/src/services/retailerService.js';
+} from '../../../frontend/src/services/retailerService.ts';
 
 export async function runRetailerServiceTests() {
   console.log('🧪 Running retailerService tests...');

@@ -1,5 +1,5 @@
-import type { ProductItem, RetailerPrice } from '../data/catalog';
-import { retailersList } from '../data/catalog';
+import type { ProductItem, RetailerPrice } from '../data/catalog.ts';
+import { retailersList } from '../data/catalog.ts';
 
 export interface SelectedRetailerMap {
   [productId: string]: RetailerPrice;

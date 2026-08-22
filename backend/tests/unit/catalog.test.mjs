@@ -1,5 +1,5 @@
 import assert from 'node:assert';
-import { interiorStyles, furnitureCatalog, decorCatalog, furnitureCategories, decorCategories } from '../../client/src/data/catalog.js';
+import { interiorStyles, furnitureCatalog, decorCatalog, furnitureCategories, decorCategories } from '../../../frontend/src/data/catalog.ts';
 
 export async function runCatalogAndAiTests() {
   console.log('🧪 Running catalog and AI validation tests...');
